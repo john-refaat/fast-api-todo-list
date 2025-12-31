@@ -1,0 +1,30 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="certifi" />
+          <option value="chardet" />
+          <option value="click" />
+          <option value="cssselect" />
+          <option value="Flask" />
+          <option value="idna" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="lxml" />
+          <option value="MarkupSafe" />
+          <option value="parsel" />
+          <option value="PyYAML" />
+          <option value="requests" />
+          <option value="selectorlib" />
+          <option value="six" />
+          <option value="urllib3" />
+          <option value="w3lib" />
+          <option value="Werkzeug" />
+          <option value="WTForms" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
